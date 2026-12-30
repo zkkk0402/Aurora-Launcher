@@ -1,0 +1,16 @@
+# Build outputs
+**/bin/
+**/obj/
+.build/
+.vs/
+*.user
+*.suo
+__pycache__/
+# Local platform state and generated sample assets
+launcher-platform/data/
+launcher-platform/logs/
+launcher-platform/release/
+launcher-platform/seed-assets/*.zip
+# Local test output
+**/.test-*/
+*.log

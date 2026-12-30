@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Aurora 星轨">
+  <defs>
+    <linearGradient id="auroraBg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#201A55"/>
+      <stop offset="0.55" stop-color="#0E1537"/>
+      <stop offset="1" stop-color="#071C2C"/>
+    </linearGradient>
+    <linearGradient id="auroraRing" x1="8" y1="12" x2="56" y2="52" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B7A6FF"/>
+      <stop offset="0.5" stop-color="#7B72FF"/>
+      <stop offset="1" stop-color="#45EFE5"/>
+    </linearGradient>
+    <radialGradient id="auroraCore" cx="0.35" cy="0.3" r="0.8">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="0.35" stop-color="#BAF9FF"/>
+      <stop offset="1" stop-color="#6D72FF"/>
+    </radialGradient>
+    <filter id="auroraGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="18" fill="url(#auroraBg)"/>
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="17.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.5"/>
+  <circle cx="32" cy="32" r="18.5" fill="none" stroke="url(#auroraRing)" stroke-opacity="0.32" stroke-width="1.4"/>
+  <g filter="url(#auroraGlow)">
+    <ellipse cx="32" cy="32" rx="26.5" ry="9.6" fill="none" stroke="url(#auroraRing)" stroke-width="2.1" transform="rotate(-27 32 32)"/>
+    <ellipse cx="32" cy="32" rx="23" ry="7.2" fill="none" stroke="#8CEEFF" stroke-opacity="0.36" stroke-width="1.2" transform="rotate(34 32 32)"/>
+    <circle cx="32" cy="32" r="7.2" fill="url(#auroraCore)"/>
+    <circle cx="29.4" cy="29.2" r="2" fill="#FFFFFF" fill-opacity="0.8"/>
+  </g>
+  <circle cx="51.6" cy="20.2" r="2.5" fill="#8AF5FF"/>
+  <circle cx="11.2" cy="42.2" r="1.9" fill="#B6A7FF"/>
+  <path d="M46.4 11.6c.5 2.1 1.3 2.9 3.4 3.4-2.1.5-2.9 1.3-3.4 3.4-.5-2.1-1.3-2.9-3.4-3.4 2.1-.5 2.9-1.3 3.4-3.4Z" fill="#F4F1FF"/>
+  <path d="M17.2 14.8c.3 1.4.9 2 2.3 2.3-1.4.3-2 .9-2.3 2.3-.3-1.4-.9-2-2.3-2.3 1.4-.3 2-.9 2.3-2.3Z" fill="#B8F6FF" fill-opacity="0.8"/>
+</svg>

@@ -1,0 +1,17 @@
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <!-- Hybrid XAML build: .g.vb and .g.resources are produced beforehand by CLR4 MSBuild
+       (see .tooling/gen_xaml.py); this project then compiles with Roslyn via dotnet build. -->
+  <ItemGroup Condition="'$(MSBuildProjectExtension)' == '.vbproj'">
+    <Compile Include="$(MSBuildProjectDirectory)\obj\$(Configuration)\**\*.g.vb" />
+    <EmbeddedResource Include="$(MSBuildProjectDirectory)\obj\$(Configuration)\$(AssemblyName).g.resources" Condition="Exists('$(MSBuildProjectDirectory)\obj\$(Configuration)\$(AssemblyName).g.resources')">
+      <LogicalName>$(AssemblyName).g.resources</LogicalName>
+    </EmbeddedResource>
+  </ItemGroup>
+  <!-- Hybrid two-pass XAML helpers invoked by .tooling/build_aurora_pcl.py with native CLR4 MSBuild. -->
+  <Target Name="AuroraPass2Prepare">
+    <ItemGroup>
+      <AssemblyForLocalTypeReference Include="$(MSBuildProjectDirectory)\$(OutputPath)$(TargetFileName)" />
+      <GeneratedBaml Include="$(MSBuildProjectDirectory)\obj\$(Configuration)\**\*.baml" />
+    </ItemGroup>
+  </Target>
+</Project>

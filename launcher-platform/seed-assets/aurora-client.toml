@@ -1,0 +1,22 @@
+# Aurora Launcher managed client profile
+# 该文件由 Aurora 更新平台托管，启动前会进行完整性校验。
+
+[client]
+name = "Aurora 星轨客户端"
+welcome_message = "愿群星照亮你的下一段旅程。"
+show_fps = true
+auto_save_interval_seconds = 120
+
+[ui]
+theme = "midnight-aurora"
+accent = "#7c5cff"
+reduce_motion = false
+
+[network]
+telemetry = false
+prefer_ipv6 = false
+
+[gameplay]
+gamma = 0.8
+render_distance = 12
+language = "zh_cn"
